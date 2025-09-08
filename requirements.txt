@@ -1,0 +1,10 @@
+# 文件UART同步传输程序依赖包
+
+# 串口通信
+pyserial==3.5
+
+# 加密功能
+cryptography==41.0.7
+
+# 其他标准库依赖已经包含在Python标准库中
+# argparse, struct, time, os, sys, zlib, base64, secrets
